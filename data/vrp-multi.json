@@ -34,15 +34,15 @@
           "entryIV": 70.05
         }
       ],
-      "perpQty": 0.011439450000000002,
-      "perpEntry": 60085.59,
-      "realizedHedgePnlUSD": -66.22702778340013,
+      "perpQty": -0.02671119000000001,
+      "perpEntry": 55187.82,
+      "realizedHedgePnlUSD": -122.2548228099001,
       "premiumCollectedUSD": 625.6783569959999,
-      "feesUSD": 15.90188191068632,
+      "feesUSD": 17.349930312818955,
       "realizedPnlUSD": -508.7753181391703,
       "cycles": 6,
-      "lastSpot": 60085.59,
-      "lastTickMs": 1796198083052
+      "lastSpot": 55187.82,
+      "lastTickMs": 1796290384499
     },
     "ETH": {
       "sym": "ETH",
@@ -77,15 +77,15 @@
           "entryIV": 76.57
         }
       ],
-      "perpQty": 0.15807340000000006,
-      "perpEntry": 1674.17,
-      "realizedHedgePnlUSD": -62.2155309389998,
+      "perpQty": -0.6843257999999999,
+      "perpEntry": 1560.21,
+      "realizedHedgePnlUSD": -80.2295756029998,
       "premiumCollectedUSD": 762.3915029,
-      "feesUSD": 14.920965071856596,
+      "feesUSD": 15.781741452051099,
       "realizedPnlUSD": -432.7928803769589,
       "cycles": 6,
-      "lastSpot": 1674.17,
-      "lastTickMs": 1796198084059
+      "lastSpot": 1560.21,
+      "lastTickMs": 1796290385659
     },
     "SOL": {
       "sym": "SOL",
@@ -121,14 +121,14 @@
         }
       ],
       "perpQty": 0,
-      "perpEntry": 72.688,
+      "perpEntry": 66.2539,
       "realizedHedgePnlUSD": 471.4825589348996,
       "premiumCollectedUSD": 670.88,
       "feesUSD": 36.63435029621241,
-      "realizedPnlUSD": -5431.329609318454,
-      "cycles": 21,
-      "lastSpot": 72.688,
-      "lastTickMs": 1796198084204
+      "realizedPnlUSD": -5763.201400679766,
+      "cycles": 22,
+      "lastSpot": 66.2539,
+      "lastTickMs": 1796290385780
     },
     "XRP": {
       "sym": "XRP",
@@ -163,15 +163,15 @@
           "entryIV": 91.62
         }
       ],
-      "perpQty": 706.5600000000004,
-      "perpEntry": 0.94566,
-      "realizedHedgePnlUSD": -15.744528640000054,
+      "perpQty": -978.6879999999998,
+      "perpEntry": 0.88999,
+      "realizedHedgePnlUSD": -55.07872384000007,
       "premiumCollectedUSD": 905.5999999999999,
-      "feesUSD": 13.593054984713454,
+      "feesUSD": 14.677016998550997,
       "realizedPnlUSD": -3754.731752282493,
       "cycles": 13,
-      "lastSpot": 0.94566,
-      "lastTickMs": 1796198089083
+      "lastSpot": 0.88999,
+      "lastTickMs": 1796290390322
     },
     "AVAX": {
       "sym": "AVAX",
@@ -206,15 +206,15 @@
           "entryIV": 90.45
         }
       ],
-      "perpQty": 71.19904,
-      "perpEntry": 6.465,
-      "realizedHedgePnlUSD": -63.38545159999997,
+      "perpQty": -157.01576000000006,
+      "perpEntry": 6.113,
+      "realizedHedgePnlUSD": -88.44751367999993,
       "premiumCollectedUSD": 941.9680000000001,
-      "feesUSD": 15.364017369059352,
+      "feesUSD": 16.32845236665178,
       "realizedPnlUSD": -1200.1021889691303,
       "cycles": 6,
-      "lastSpot": 6.465,
-      "lastTickMs": 1796198091851
+      "lastSpot": 6.113,
+      "lastTickMs": 1796290393437
     },
     "TRX": {
       "sym": "TRX",
@@ -250,29 +250,17 @@
         }
       ],
       "perpQty": -18100,
-      "perpEntry": 0.290444,
-      "realizedHedgePnlUSD": 96.2053909570012,
+      "perpEntry": 0.287607,
+      "realizedHedgePnlUSD": 147.5550909570008,
       "premiumCollectedUSD": 277.83500000000004,
-      "feesUSD": 62.08055691492645,
-      "realizedPnlUSD": -6025.623944639029,
-      "cycles": 21,
-      "lastSpot": 0.290444,
-      "lastTickMs": 1796198091992
+      "feesUSD": 63.60418982061862,
+      "realizedPnlUSD": -6431.151343502647,
+      "cycles": 22,
+      "lastSpot": 0.287607,
+      "lastTickMs": 1796290393527
     }
   },
   "history": [
-    {
-      "ts": "2026-09-11T21:08:40.710Z",
-      "total": 59561.54,
-      "per": {
-        "BTC": 9906.26,
-        "ETH": 9989.03,
-        "SOL": 10064.23,
-        "XRP": 9554.91,
-        "AVAX": 9773.39,
-        "TRX": 10273.72
-      }
-    },
     {
       "ts": "2026-09-11T23:13:55.585Z",
       "total": 59561.13,
@@ -5059,6 +5047,18 @@
         "XRP": 6354.43,
         "AVAX": 8885.22,
         "TRX": 3974.38
+      }
+    },
+    {
+      "ts": "2026-12-03T09:33:15.437Z",
+      "total": 41855.83,
+      "per": {
+        "BTC": 9339.15,
+        "ETH": 9513.2,
+        "SOL": 4236.8,
+        "XRP": 6312.6,
+        "AVAX": 8885.23,
+        "TRX": 3568.85
       }
     }
   ]

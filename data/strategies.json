@@ -1,29 +1,22 @@
 {
   "startedAt": "2026-06-09T00:58:55.882Z",
   "carry": {
-    "equity": 10076.596986067427,
-    "lastTickMs": 1797062129067,
+    "equity": 10071.831435635408,
+    "lastTickMs": 1797118118909,
     "meta": {
-      "lastRatio": 0.99972904,
-      "cumFunding": 1.4047505983993056,
-      "cumStaking": 153.11447093797568,
-      "cumDepeg": -1.3650000000009292,
-      "cumCost": -76.55723546898784
+      "lastRatio": 0.99918425,
+      "cumFunding": 1.8207862299270834,
+      "cumStaking": 153.64709881088282,
+      "cumDepeg": -6.812900000000546,
+      "cumCost": -76.82354940544141
     }
   },
   "lending": {
-    "equity": 10188.1717608,
-    "lastTickMs": 1797062129067,
+    "equity": 10188.859118005477,
+    "lastTickMs": 1797118118909,
     "meta": {}
   },
   "history": [
-    {
-      "ts": "2026-09-14T18:45:26.459Z",
-      "carry": 10019.04,
-      "lending": 10095.94,
-      "fundingAnn": 0,
-      "lendApy": 3.6
-    },
     {
       "ts": "2026-09-14T22:11:07.816Z",
       "carry": 10035.9,
@@ -2815,6 +2808,13 @@
       "carry": 10076.6,
       "lending": 10188.17,
       "fundingAnn": 0,
+      "lendApy": 3.8
+    },
+    {
+      "ts": "2026-12-12T23:28:38.909Z",
+      "carry": 10071.83,
+      "lending": 10188.86,
+      "fundingAnn": 2.3,
       "lendApy": 3.8
     }
   ]
